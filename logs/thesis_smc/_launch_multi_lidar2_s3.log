@@ -1,0 +1,966 @@
+[INFO] [launch]: All log files can be found below /home/seo/.ros/log/2026-12-01-02-48-49-501915-seo-19467
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [19472]
+[INFO] [gzclient-2]: process started with pid [19474]
+[INFO] [rviz2-3]: process started with pid [19476]
+[INFO] [robot_state_publisher-4]: process started with pid [19478]
+[INFO] [joint_state_publisher-5]: process started with pid [19480]
+[INFO] [spawn_entity.py-6]: process started with pid [19482]
+[INFO] [static_transform_publisher-7]: process started with pid [19484]
+[INFO] [static_transform_publisher-8]: process started with pid [19486]
+[INFO] [pointcloud_to_laserscan_node-9]: process started with pid [19488]
+[INFO] [map_server-10]: process started with pid [19490]
+[INFO] [amcl-11]: process started with pid [19492]
+[INFO] [lifecycle_manager-12]: process started with pid [19494]
+[INFO] [bird_detector_node-13]: process started with pid [19496]
+[INFO] [bird_pursuit_node-14]: process started with pid [19498]
+[INFO] [trajectory_viz_node-15]: process started with pid [19500]
+[INFO] [ft_fusion_node-16]: process started with pid [19502]
+[INFO] [eval_logger_node-17]: process started with pid [19504]
+[static_transform_publisher-7] [WARN] [1796060929.625166985] []: Old-style arguments are deprecated; see --help for new-style arguments
+[static_transform_publisher-8] [WARN] [1796060929.625971823] []: Old-style arguments are deprecated; see --help for new-style arguments
+[static_transform_publisher-7] [INFO] [1796060929.640906197] [tf_odom_lidar1]: Spinning until stopped - publishing transform
+[static_transform_publisher-7] translation: ('-9.333300', '0.000000', '1.800000')
+[static_transform_publisher-7] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-7] from 'odom' to 'lidar1'
+[static_transform_publisher-8] [INFO] [1796060929.641038958] [tf_odom_lidar2]: Spinning until stopped - publishing transform
+[static_transform_publisher-8] translation: ('9.333300', '0.000000', '1.800000')
+[static_transform_publisher-8] rotation: ('0.000000', '0.000000', '1.000000', '0.000001')
+[static_transform_publisher-8] from 'odom' to 'lidar2'
+[robot_state_publisher-4] [WARN] [1796060929.643243688] [robot_state_publisher]: No robot_description parameter, but command-line argument available.  Assuming argument is name of URDF file.  This backwards compatibility fallback will be removed in the future.
+[lifecycle_manager-12] [INFO] [1796060929.644928138] [lifecycle_manager_localization]: Creating
+[amcl-11] [INFO] [1796060929.645008199] [amcl]: 
+[amcl-11] 	amcl lifecycle node launched. 
+[amcl-11] 	Waiting on external lifecycle transitions to activate
+[amcl-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-11] [INFO] [1796060929.645866924] [amcl]: Creating
+[lifecycle_manager-12] [INFO] [1796060929.646582554] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[robot_state_publisher-4] [INFO] [1796060929.648496472] [robot_state_publisher]: got segment 3d_camera_link
+[robot_state_publisher-4] [INFO] [1796060929.648541098] [robot_state_publisher]: got segment base_footprint
+[robot_state_publisher-4] [INFO] [1796060929.648553481] [robot_state_publisher]: got segment base_imu_link
+[robot_state_publisher-4] [INFO] [1796060929.648563849] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-4] [INFO] [1796060929.648573804] [robot_state_publisher]: got segment left_down_wheel_link
+[robot_state_publisher-4] [INFO] [1796060929.648583590] [robot_state_publisher]: got segment left_up_wheel_link
+[robot_state_publisher-4] [INFO] [1796060929.648592810] [robot_state_publisher]: got segment livox
+[robot_state_publisher-4] [INFO] [1796060929.648602212] [robot_state_publisher]: got segment pt_base_link
+[robot_state_publisher-4] [INFO] [1796060929.648611582] [robot_state_publisher]: got segment pt_camera_link
+[robot_state_publisher-4] [INFO] [1796060929.648620648] [robot_state_publisher]: got segment pt_link1
+[robot_state_publisher-4] [INFO] [1796060929.648629968] [robot_state_publisher]: got segment pt_link2
+[robot_state_publisher-4] [INFO] [1796060929.648639062] [robot_state_publisher]: got segment right_down_wheel_link
+[robot_state_publisher-4] [INFO] [1796060929.648648726] [robot_state_publisher]: got segment right_up_wheel_link
+[lifecycle_manager-12] [INFO] [1796060929.663966195] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-12] [INFO] [1796060929.664037832] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[map_server-10] [INFO] [1796060929.664538729] [map_server]: 
+[map_server-10] 	map_server lifecycle node launched. 
+[map_server-10] 	Waiting on external lifecycle transitions to activate
+[map_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-10] [INFO] [1796060929.664758028] [map_server]: Creating
+[map_server-10] [INFO] [1796060929.665206261] [map_server]: Configuring
+[map_server-10] [INFO] [1796060929.665305822] [map_io]: Loading yaml file: /home/seo/ros2_ws/ugv_ws/install/ugv_gazebo/share/ugv_gazebo/maps/map_3lidar_20x20.yaml
+[map_server-10] [INFO] [1796060929.665652627] [map_io]: resolution: 0.05
+[map_server-10] [INFO] [1796060929.665666603] [map_io]: origin[0]: -11
+[map_server-10] [INFO] [1796060929.665682207] [map_io]: origin[1]: -11
+[map_server-10] [INFO] [1796060929.665689331] [map_io]: origin[2]: 0
+[map_server-10] [INFO] [1796060929.665696665] [map_io]: free_thresh: 0.25
+[map_server-10] [INFO] [1796060929.665704009] [map_io]: occupied_thresh: 0.65
+[map_server-10] [INFO] [1796060929.665711778] [map_io]: mode: trinary
+[map_server-10] [INFO] [1796060929.665719973] [map_io]: negate: 0
+[map_server-10] [INFO] [1796060929.665960005] [map_io]: Loading image_file: /home/seo/ros2_ws/ugv_ws/install/ugv_gazebo/share/ugv_gazebo/maps/map_3lidar_20x20.pgm
+[rviz2-3] Warning: Ignoring XDG_SESSION_TYPE=wayland on Gnome. Use QT_QPA_PLATFORM=wayland to run on Wayland anyway.
+[map_server-10] [INFO] [1796060929.689878878] [map_io]: Read map /home/seo/ros2_ws/ugv_ws/install/ugv_gazebo/share/ugv_gazebo/maps/map_3lidar_20x20.pgm: 440 X 440 map @ 0.05 m/cell
+[lifecycle_manager-12] [INFO] [1796060929.694949294] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[amcl-11] [INFO] [1796060929.695303074] [amcl]: Configuring
+[amcl-11] [INFO] [1796060929.695405474] [amcl]: initTransforms
+[amcl-11] [INFO] [1796060929.700174314] [amcl]: initPubSub
+[amcl-11] [INFO] [1796060929.702432686] [amcl]: Subscribed to map topic.
+[lifecycle_manager-12] [INFO] [1796060929.703940975] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[map_server-10] [INFO] [1796060929.704071570] [map_server]: Activating
+[map_server-10] [INFO] [1796060929.704569171] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-11] [INFO] [1796060929.704963576] [amcl]: Received a 440 X 440 map @ 0.050 m/pix
+[lifecycle_manager-12] [INFO] [1796060929.807360166] [lifecycle_manager_localization]: Server map_server connected with bond.
+[lifecycle_manager-12] [INFO] [1796060929.807409998] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[amcl-11] [INFO] [1796060929.807798874] [amcl]: Activating
+[amcl-11] [INFO] [1796060929.807847029] [amcl]: initialPoseReceived
+[amcl-11] [INFO] [1796060929.807951360] [amcl]: Setting pose (0.000000): 0.000 0.000 0.000
+[amcl-11] [INFO] [1796060929.808772755] [amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1796060929.912549413] [lifecycle_manager_localization]: Server amcl connected with bond.
+[lifecycle_manager-12] [INFO] [1796060929.912606740] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-12] [INFO] [1796060929.912623542] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[gzserver-1] Gazebo multi-robot simulator, version 11.10.2
+[gzserver-1] Copyright (C) 2012 Open Source Robotics Foundation.
+[gzserver-1] Released under the Apache 2 License.
+[gzserver-1] http://gazebosim.org
+[gzserver-1] 
+[eval_logger_node-17] [INFO] [1796060929.929440312] [eval_logger_node]: [평가로거] 기록 시작 → /home/seo/ros2_ws/ugv_ws/logs/thesis_smc/thesis_multi_lidar2_s3_20261201_024849.csv
+[trajectory_viz_node-15] [INFO] [1796060929.979606725] [trajectory_viz_node]: Trajectory viz node started (frame=odom, max_points=1000).
+[bird_pursuit_node-14] [INFO] [1796060930.001839001] [bird_pursuit_node]: Bird pursuit node started (steering_mode=smc, pn_gain=3.5, pp_angular_gain=2.0, sta_k1=1.5, sta_k2=0.2, bearing_deadband=0.05, sta_u1_limit=1.0, sta_kd=1.0).
+[spawn_entity.py-6] [INFO] [1796060930.013832531] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-6] [INFO] [1796060930.014052311] [spawn_entity]: Loading entity XML from file /home/seo/ros2_ws/ugv_ws/install/ugv_gazebo/share/ugv_gazebo/models/ugv_rover/model.sdf
+[spawn_entity.py-6] [INFO] [1796060930.014812195] [spawn_entity]: Waiting for service /spawn_entity, timeout = 30
+[spawn_entity.py-6] [INFO] [1796060930.014982278] [spawn_entity]: Waiting for service /spawn_entity
+[pointcloud_to_laserscan_node-9] [INFO] [1796060930.020932389] [pointcloud_to_laserscan_node]: Subscribed PointCloud2: /fused_pointcloud2
+[pointcloud_to_laserscan_node-9] [INFO] [1796060930.021195103] [pointcloud_to_laserscan_node]: Publishing LaserScan: /scan
+[pointcloud_to_laserscan_node-9] [INFO] [1796060930.021410869] [pointcloud_to_laserscan_node]: LaserScan frame: base_footprint
+[pointcloud_to_laserscan_node-9] [INFO] [1796060930.021596039] [pointcloud_to_laserscan_node]: Publishing OccupancyGrid: /projected_map
+[pointcloud_to_laserscan_node-9] [INFO] [1796060930.021774609] [pointcloud_to_laserscan_node]: Map target frame: odom
+[pointcloud_to_laserscan_node-9] [INFO] [1796060930.021962380] [pointcloud_to_laserscan_node]: Map size: 30.0 x 30.0 m, resolution=0.050, cells=600 x 600
+[rviz2-3] [INFO] [1796060930.098279781] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1796060930.098381728] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[gzserver-1] [1;33m[Wrn] [gazebo_ros_init.cpp:178] [0m[1;33m
+[gzserver-1] #     # ####### ####### ###  #####  #######
+[gzserver-1] ##    # #     #    #     #  #     # #
+[gzserver-1] # #   # #     #    #     #  #       #
+[gzserver-1] #  #  # #     #    #     #  #       #####
+[gzserver-1] #   # # #     #    #     #  #       #
+[gzserver-1] #    ## #     #    #     #  #     # #
+[gzserver-1] #     # #######    #    ###  #####  #######
+[gzserver-1] 
+[gzserver-1] This version of Gazebo, now called Gazebo classic, reaches end-of-life
+[gzserver-1] in January 2025. Users are highly encouraged to migrate to the new Gazebo
+[gzserver-1] using our migration guides (https://gazebosim.org/docs/latest/gazebo_classic_migration?utm_source=gazebo_ros_pkgs&utm_medium=cli)
+[gzserver-1] 
+[gzserver-1] [0m[1;33m
+[ft_fusion_node-16] [INFO] [1796060930.109908787] [ft_fusion_node]: [고장허용 융합] 소스=['lidar1_PointCloud2', 'lidar2_PointCloud2', 'mid360_PointCloud2'], stale_timeout=0.3s, 고장주입=lidar2_PointCloud2 (새 등장 +60.0s), max pts=[8000, 8000, 15000]
+[rviz2-3] [INFO] [1796060930.110539264] [rviz2]: Stereo is NOT SUPPORTED
+[bird_detector_node-13] [INFO] [1796060930.569826862] [bird_detector_node]: Bird detector node (DBSCAN + KF, world frame) started.
+[gzserver-1] [0m[1;33m[0m[1;33m[0m[INFO] [1796060930.793090616] [LivoxPointsPlugin]: load csv file name: /home/seo/ros2_ws/ugv_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/scan_mode/mid360.csv
+[spawn_entity.py-6] [INFO] [1796060931.019412534] [spawn_entity]: Calling service /spawn_entity
+[gzserver-1] [1;32m[Msg] [0m[1;32mWaiting for master.[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mConnected to gazebo master @ [0m[1;32mhttp://127.0.0.1:11345[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mPublicized address: [0m[1;32m192.168.0.103[0m[1;32m
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;32m[Msg] [0m[1;32mLoading world file [[0m[1;32m/home/seo/ros2_ws/ugv_ws/install/ugv_gazebo/share/ugv_gazebo/worlds/ugv_world_3lidar.world[0m[1;32m][0m[1;32m
+[gzserver-1] cannot convert str:
+[gzserver-1] data size:800000
+[gzserver-1] [INFO] [1796060931.558376208] [LivoxPointsPlugin]: ros topic name: lidar1
+[gzserver-1] [INFO] [1796060931.611201340] [LivoxPointsPlugin]: scan info size: 800000
+[gzserver-1] [INFO] [1796060931.611923552] [LivoxPointsPlugin]: sample: 12000
+[gzserver-1] [INFO] [1796060931.611930972] [LivoxPointsPlugin]: downsample: 1
+[gzserver-1] [INFO] [1796060933.079787333] [LivoxPointsPlugin]: load csv file name: /home/seo/ros2_ws/ugv_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/scan_mode/mid360.csv
+[gzserver-1] cannot convert str:
+[gzserver-1] data size:800000
+[gzserver-1] [INFO] [1796060933.875429522] [LivoxPointsPlugin]: ros topic name: lidar2
+[gzserver-1] [INFO] [1796060933.929558751] [LivoxPointsPlugin]: scan info size: 800000
+[gzserver-1] [INFO] [1796060933.929863836] [LivoxPointsPlugin]: sample: 12000
+[gzserver-1] [INFO] [1796060933.929869511] [LivoxPointsPlugin]: downsample: 1
+[INFO] [patrol_node-18]: process started with pid [19880]
+[gzserver-1] [INFO] [1796060935.414230107] [gimbal.camera_imu_plugin]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[gzserver-1] [1;33m[Wrn] [Event.cc:61] [0m[1;33mWarning: Deleting a connection right after creation. [0m[1;33mMake sure to save the ConnectionPtr from a Connect call
+[gzserver-1] [0m[INFO] [1796060935.560468401] [gimbal_camera_plugin]: Publishing camera info to [/gimbal/camera_info]
+[gzserver-1] [INFO] [1796060935.577248268] [gazebo_ros_state]: Publishing states of gazebo models at [/model_states]
+[gzserver-1] [INFO] [1796060935.577917368] [gazebo_ros_state]: Publishing states of gazebo links at [/link_states]
+[gzserver-1] [INFO] [1796060935.601678690] [gimbal_joint_controller_cgo3_horizontal_arm_joint]: joint 'cgo3_horizontal_arm_joint' <- /gimbal/roll_cmd  (p=0.800 i=0.03500 d=0.0200, cmd +/-5.00 N.m)
+[gzserver-1] [INFO] [1796060935.607834308] [gimbal_joint_controller_cgo3_camera_joint]: joint 'cgo3_camera_joint' <- /gimbal/pitch_cmd  (p=0.800 i=0.01245 d=0.0150, cmd +/-5.00 N.m)
+[gzserver-1] [INFO] [1796060935.614466059] [gimbal_joint_controller_cgo3_vertical_arm_joint]: joint 'cgo3_vertical_arm_joint' <- /gimbal/yaw_cmd  (p=0.300 i=0.01245 d=0.0150, cmd +/-5.00 N.m)
+[gzserver-1] [INFO] [1796060935.625614642] [gimbal.gimbal_joint_states]: Going to publish joint [cgo3_vertical_arm_joint]
+[gzserver-1] [INFO] [1796060935.625654446] [gimbal.gimbal_joint_states]: Going to publish joint [cgo3_horizontal_arm_joint]
+[gzserver-1] [INFO] [1796060935.625662600] [gimbal.gimbal_joint_states]: Going to publish joint [cgo3_camera_joint]
+[gzserver-1] [INFO] [1796060935.691120099] [imu_plugin]: <initial_orientation_as_reference> is unset, using default value of false to comply with REP 145 (world as orientation reference)
+[spawn_entity.py-6] [INFO] [1796060935.779769903] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [ugv_rover]
+[gzserver-1] [INFO] [1796060935.786501162] [LivoxPointsPlugin]: load csv file name: /home/seo/ros2_ws/ugv_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/scan_mode/mid360.csv
+[INFO] [spawn_entity.py-6]: process has finished cleanly [pid 19482]
+[gzserver-1] cannot convert str:
+[gzserver-1] data size:800000
+[gzserver-1] [INFO] [1796060936.604257583] [LivoxPointsPlugin]: ros topic name: mid360
+[gzserver-1] [INFO] [1796060936.654894360] [LivoxPointsPlugin]: scan info size: 800000
+[gzserver-1] [INFO] [1796060936.655193463] [LivoxPointsPlugin]: sample: 12000
+[gzserver-1] [INFO] [1796060936.655198083] [LivoxPointsPlugin]: downsample: 1
+[gzserver-1] [INFO] [1796060938.098905981] [skid_steer_drive_controller]: Wheel pair 1 separation set to [0.175000m]
+[gzserver-1] [INFO] [1796060938.098980836] [skid_steer_drive_controller]: Wheel pair 2 separation set to [0.175000m]
+[gzserver-1] [INFO] [1796060938.099001883] [skid_steer_drive_controller]: Wheel pair 1 diameter set to [0.050000m]
+[gzserver-1] [INFO] [1796060938.099026180] [skid_steer_drive_controller]: Wheel pair 2 diameter set to [0.050000m]
+[gzserver-1] [INFO] [1796060938.100735893] [skid_steer_drive_controller]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1796060938.102784625] [skid_steer_drive_controller]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1796060938.105019615] [skid_steer_drive_controller]: Publishing odom transforms between [odom] and [base_footprint]
+[gzserver-1] [INFO] [1796060938.111234142] [gazebo_ros_joint_state_publisher]: Going to publish joint [left_up_wheel_link_joint]
+[gzserver-1] [INFO] [1796060938.111264508] [gazebo_ros_joint_state_publisher]: Going to publish joint [right_up_wheel_link_joint]
+[gzserver-1] [INFO] [1796060938.111272998] [gazebo_ros_joint_state_publisher]: Going to publish joint [left_down_wheel_link_joint]
+[gzserver-1] [INFO] [1796060938.111278655] [gazebo_ros_joint_state_publisher]: Going to publish joint [right_down_wheel_link_joint]
+[gzserver-1] [INFO] [1796060938.111284301] [gazebo_ros_joint_state_publisher]: Going to publish joint [pt_link1_to_pt_link2]
+[INFO] [python3-19]: process started with pid [19917]
+[amcl-11] [INFO] [1796060938.406574604] [amcl]: createLaserObject
+[python3-19] [INFO] [1796060938.444654809] [bird_manager]: [bird_manager] flight_speed=1.200 m/s, max_turn_rate=120.0 deg/s (랜덤 방향전환 비행)
+[python3-19] [INFO] [1796060938.450043527] [bird_manager]: Waiting for spawn/delete services...
+[python3-19] [INFO] [1796060938.453968393] [bird_manager]: bird_manager ready. "bird_in" → 스폰 + 랜덤 방향전환 비행 시작  |  "bird_out" → 제거
+[INFO] [python3-20]: process started with pid [19932]
+[INFO] [gnome-terminal-21]: process started with pid [19934]
+[INFO] [gnome-terminal-22]: process started with pid [19936]
+[INFO] [gnome-terminal-21]: process has finished cleanly [pid 19934]
+[INFO] [gnome-terminal-22]: process has finished cleanly [pid 19936]
+[python3-20] [INFO] [1796060942.272256982] [gimbal_bird_tracker]: Loading YOLO model: yolo11l.pt
+[python3-20] [INFO] [1796060943.359263683] [gimbal_bird_tracker]: YOLO model ready.
+[python3-20] [INFO] [1796060943.368200273] [gimbal_bird_tracker]: GimbalBirdTracker started. conf=0.2, fov_h=2.000rad, img=1280x720, model=yolo11l.pt
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[amcl-11] [INFO] [1796060944.440246080] [amcl]: initialPoseReceived
+[amcl-11] [WARN] [1796060944.440450963] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 5.000000 but the latest data is at time 4.831000, when looking up transform from frame [base_footprint] to frame [odom])
+[amcl-11] [INFO] [1796060944.440466091] [amcl]: Setting pose (5.000000): 0.000 0.000 0.000
+[patrol_node-18] [INFO] [1796060944.455075563] [patrol_node]: [LOCALIZER] Initial pose published: (0, 0, yaw=0).
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-19] [INFO] [1796060956.766621348] [bird_manager]: [CMD] bird_in — spawning at (-4.72, 0.80, 3.42), target=(1.87, 2.26, 2.66)
+[python3-19] [INFO] [1796060956.946432088] [bird_manager]: Bird spawned — starting random-direction flight.
+[ft_fusion_node-16] [INFO] [1796060956.955386283] [ft_fusion_node]: 새 등장 감지 (t=14.7s)
+[bird_detector_node-13] [INFO] [1796060957.264980307] [bird_detector_node]: [BIRD] world x=-4.691 y=0.731 z=3.334 | dist=6.28m bearing=-108.4deg | id=0
+[bird_detector_node-13] [INFO] [1796060957.904420319] [bird_detector_node]: [BIRD] world x=-3.997 y=0.876 z=3.257 | dist=6.40m bearing=-116.0deg | id=0
+[bird_detector_node-13] [INFO] [1796060958.550265746] [bird_detector_node]: [BIRD] world x=-3.215 y=1.024 z=3.124 | dist=6.51m bearing=-113.3deg | id=0
+[bird_detector_node-13] [INFO] [1796060959.189788391] [bird_detector_node]: [BIRD] world x=-2.678 y=1.166 z=3.082 | dist=6.64m bearing=-85.9deg | id=0
+[bird_detector_node-13] [INFO] [1796060959.850380144] [bird_detector_node]: [BIRD] world x=-1.940 y=1.353 z=2.997 | dist=6.85m bearing=-63.1deg | id=0
+[bird_detector_node-13] [INFO] [1796060960.508096384] [bird_detector_node]: [BIRD] world x=-1.081 y=1.494 z=2.857 | dist=6.96m bearing=-46.3deg | id=0
+[bird_detector_node-13] [INFO] [1796060961.165547311] [bird_detector_node]: [BIRD] world x=-0.283 y=1.683 z=2.843 | dist=6.95m bearing=-31.2deg | id=0
+[bird_detector_node-13] [INFO] [1796060961.820063313] [bird_detector_node]: [BIRD] world x=0.363 y=1.801 z=2.786 | dist=6.63m bearing=-15.5deg | id=0
+[bird_detector_node-13] [INFO] [1796060962.483582602] [bird_detector_node]: [BIRD] world x=1.142 y=2.037 z=2.566 | dist=6.33m bearing=-0.9deg | id=0
+[bird_detector_node-13] [INFO] [1796060963.141169000] [bird_detector_node]: [BIRD] world x=1.713 y=2.569 z=2.680 | dist=6.03m bearing=+14.6deg | id=0
+[bird_detector_node-13] [INFO] [1796060963.785169681] [bird_detector_node]: [BIRD] world x=1.168 y=3.132 z=2.648 | dist=5.09m bearing=+33.6deg | id=0
+[bird_detector_node-13] [INFO] [1796060964.433640518] [bird_detector_node]: [BIRD] world x=0.525 y=3.305 z=2.703 | dist=4.14m bearing=+47.4deg | id=0
+[bird_detector_node-13] [INFO] [1796060965.090848237] [bird_detector_node]: [BIRD] world x=-0.258 y=3.513 z=2.725 | dist=3.85m bearing=+58.5deg | id=0
+[bird_detector_node-13] [INFO] [1796060965.743491610] [bird_detector_node]: [BIRD] world x=-0.945 y=3.706 z=2.760 | dist=3.97m bearing=+60.1deg | id=0
+[bird_detector_node-13] [INFO] [1796060966.397543595] [bird_detector_node]: [BIRD] world x=-1.657 y=3.948 z=2.807 | dist=4.29m bearing=+55.4deg | id=0
+[bird_detector_node-13] [INFO] [1796060967.057091420] [bird_detector_node]: [BIRD] world x=-2.395 y=4.226 z=2.799 | dist=4.64m bearing=+45.6deg | id=0
+[bird_detector_node-13] [INFO] [1796060967.715979401] [bird_detector_node]: [BIRD] world x=-3.212 y=4.411 z=3.000 | dist=4.88m bearing=+34.3deg | id=0
+[bird_detector_node-13] [INFO] [1796060968.364343795] [bird_detector_node]: [BIRD] world x=-3.925 y=4.659 z=2.916 | dist=4.85m bearing=+22.9deg | id=0
+[bird_detector_node-13] [INFO] [1796060969.012684630] [bird_detector_node]: [BIRD] world x=-4.469 y=4.869 z=2.853 | dist=4.41m bearing=+14.3deg | id=0
+[bird_detector_node-13] [INFO] [1796060969.675173362] [bird_detector_node]: [BIRD] world x=-5.332 y=5.033 z=2.949 | dist=4.07m bearing=+7.8deg | id=0
+[bird_detector_node-13] [INFO] [1796060970.333342629] [bird_detector_node]: [BIRD] world x=-5.900 y=5.329 z=2.915 | dist=3.42m bearing=-3.9deg | id=0
+[bird_detector_node-13] [INFO] [1796060970.983338488] [bird_detector_node]: [BIRD] world x=-6.559 y=5.541 z=2.922 | dist=2.80m bearing=-13.6deg | id=0
+[bird_detector_node-13] [INFO] [1796060971.636292322] [bird_detector_node]: [BIRD] world x=-7.391 y=5.606 z=3.030 | dist=2.46m bearing=-16.6deg | id=0
+[bird_detector_node-13] [INFO] [1796060972.317997959] [bird_detector_node]: [BIRD] world x=-8.200 y=5.856 z=3.010 | dist=2.33m bearing=-20.3deg | id=0
+[bird_detector_node-13] [INFO] [1796060972.975741128] [bird_detector_node]: [BIRD] world x=-8.693 y=6.467 z=3.112 | dist=2.27m bearing=-33.2deg | id=0
+[bird_detector_node-13] [INFO] [1796060973.636219491] [bird_detector_node]: [BIRD] world x=-8.134 y=7.183 z=3.096 | dist=2.14m bearing=-63.9deg | id=0
+[bird_detector_node-13] [INFO] [1796060974.286908910] [bird_detector_node]: [BIRD] world x=-7.325 y=7.562 z=3.174 | dist=2.48m bearing=-84.2deg | id=0
+[bird_detector_node-13] [INFO] [1796060974.945719988] [bird_detector_node]: [BIRD] world x=-6.654 y=7.775 z=3.349 | dist=2.96m bearing=-86.3deg | id=0
+[bird_detector_node-13] [INFO] [1796060975.603892405] [bird_detector_node]: [BIRD] world x=-6.039 y=8.128 z=3.447 | dist=3.58m bearing=-76.7deg | id=0
+[bird_detector_node-13] [INFO] [1796060976.262898216] [bird_detector_node]: [BIRD] world x=-5.452 y=8.610 z=3.453 | dist=4.23m bearing=-59.4deg | id=0
+[bird_detector_node-13] [INFO] [1796060976.918886168] [bird_detector_node]: [BIRD] world x=-4.797 y=8.724 z=3.492 | dist=4.53m bearing=-35.3deg | id=0
+[bird_detector_node-13] [INFO] [1796060977.566542599] [bird_detector_node]: [BIRD] world x=-4.183 y=8.087 z=3.600 | dist=4.19m bearing=-25.8deg | id=0
+[bird_detector_node-13] [INFO] [1796060978.216792737] [bird_detector_node]: [BIRD] world x=-3.590 y=7.431 z=3.646 | dist=3.77m bearing=-30.4deg | id=0
+[bird_detector_node-13] [INFO] [1796060978.864644283] [bird_detector_node]: [BIRD] world x=-3.137 y=7.014 z=3.584 | dist=3.35m bearing=-30.5deg | id=0
+[bird_detector_node-13] [INFO] [1796060979.516351957] [bird_detector_node]: [BIRD] world x=-2.440 y=6.601 z=3.679 | dist=3.27m bearing=-25.6deg | id=0
+[bird_detector_node-13] [INFO] [1796060980.160145341] [bird_detector_node]: [BIRD] world x=-1.833 y=6.147 z=3.631 | dist=3.10m bearing=-18.6deg | id=0
+[bird_detector_node-13] [INFO] [1796060980.800257286] [bird_detector_node]: [BIRD] world x=-1.101 y=5.733 z=3.663 | dist=3.00m bearing=-4.1deg | id=0
+[bird_detector_node-13] [INFO] [1796060981.443169297] [bird_detector_node]: [BIRD] world x=-0.499 y=4.990 z=3.756 | dist=2.93m bearing=+4.2deg | id=0
+[bird_detector_node-13] [INFO] [1796060982.083573395] [bird_detector_node]: [BIRD] world x=0.353 y=4.478 z=3.794 | dist=2.83m bearing=+16.9deg | id=0
+[bird_detector_node-13] [INFO] [1796060982.726321748] [bird_detector_node]: [BIRD] world x=0.919 y=3.982 z=3.786 | dist=2.52m bearing=+23.5deg | id=0
+[bird_detector_node-13] [INFO] [1796060983.363692777] [bird_detector_node]: [BIRD] world x=1.470 y=3.361 z=3.872 | dist=2.38m bearing=+19.6deg | id=0
+[bird_detector_node-13] [INFO] [1796060984.004027065] [bird_detector_node]: [BIRD] world x=2.162 y=2.862 z=3.927 | dist=2.36m bearing=+13.9deg | id=0
+[bird_detector_node-13] [INFO] [1796060984.661662831] [bird_detector_node]: [BIRD] world x=2.828 y=2.377 z=3.953 | dist=2.32m bearing=+4.8deg | id=0
+[bird_detector_node-13] [INFO] [1796060985.301601171] [bird_detector_node]: [BIRD] world x=3.365 y=1.881 z=3.912 | dist=2.16m bearing=-4.7deg | id=0
+[bird_detector_node-13] [INFO] [1796060985.955678021] [bird_detector_node]: [BIRD] world x=3.965 y=1.418 z=3.946 | dist=2.04m bearing=-6.9deg | id=0
+[bird_detector_node-13] [INFO] [1796060986.595368127] [bird_detector_node]: [BIRD] world x=4.632 y=0.900 z=3.977 | dist=2.07m bearing=-5.6deg | id=0
+[bird_detector_node-13] [INFO] [1796060987.243107437] [bird_detector_node]: [BIRD] world x=5.202 y=0.443 z=3.866 | dist=2.03m bearing=-1.4deg | id=0
+[bird_detector_node-13] [INFO] [1796060987.894327398] [bird_detector_node]: [BIRD] world x=5.774 y=-0.033 z=3.895 | dist=2.01m bearing=+1.6deg | id=0
+[bird_detector_node-13] [INFO] [1796060988.541777236] [bird_detector_node]: [BIRD] world x=6.207 y=-0.630 z=3.992 | dist=1.92m bearing=-2.5deg | id=0
+[bird_detector_node-13] [INFO] [1796060989.179989004] [bird_detector_node]: [BIRD] world x=5.699 y=-1.146 z=4.022 | dist=1.42m bearing=-33.2deg | id=6
+[bird_detector_node-13] [INFO] [1796060989.814695140] [bird_detector_node]: [BIRD] world x=4.815 y=-0.983 z=4.015 | dist=1.24m bearing=-73.2deg | id=6
+[bird_detector_node-13] [INFO] [1796060990.466023717] [bird_detector_node]: [BIRD] world x=4.014 y=-0.689 z=4.179 | dist=1.74m bearing=-76.7deg | id=6
+[bird_detector_node-13] [INFO] [1796060991.107044262] [bird_detector_node]: [BIRD] world x=3.216 y=-0.421 z=4.147 | dist=2.44m bearing=-60.4deg | id=6
+[bird_detector_node-13] [INFO] [1796060991.757990471] [bird_detector_node]: [BIRD] world x=2.448 y=-0.242 z=4.091 | dist=3.02m bearing=-50.4deg | id=6
+[bird_detector_node-13] [INFO] [1796060992.401284512] [bird_detector_node]: [BIRD] world x=1.815 y=-0.021 z=4.188 | dist=3.27m bearing=-48.5deg | id=6
+[bird_detector_node-13] [INFO] [1796060993.054366070] [bird_detector_node]: [BIRD] world x=1.157 y=0.161 z=4.151 | dist=3.41m bearing=-41.4deg | id=6
+[bird_detector_node-13] [INFO] [1796060993.693631628] [bird_detector_node]: [BIRD] world x=0.377 y=0.315 z=4.242 | dist=3.47m bearing=-31.3deg | id=6
+[bird_detector_node-13] [INFO] [1796060994.325639547] [bird_detector_node]: [BIRD] world x=-0.342 y=0.483 z=4.205 | dist=3.26m bearing=-21.1deg | id=6
+[bird_detector_node-13] [INFO] [1796060994.965664238] [bird_detector_node]: [BIRD] world x=-1.220 y=0.735 z=4.302 | dist=3.11m bearing=-6.1deg | id=6
+[bird_detector_node-13] [INFO] [1796060995.610423067] [bird_detector_node]: [BIRD] world x=-2.154 y=1.083 z=4.360 | dist=3.05m bearing=+12.8deg | id=6
+[bird_detector_node-13] [INFO] [1796060996.257175645] [bird_detector_node]: [BIRD] world x=-3.082 y=1.358 z=4.402 | dist=3.01m bearing=+30.9deg | id=6
+[bird_detector_node-13] [INFO] [1796060996.895474043] [bird_detector_node]: [BIRD] world x=-3.754 y=1.535 z=4.553 | dist=2.84m bearing=+44.2deg | id=6
+[bird_detector_node-13] [INFO] [1796060997.532033851] [bird_detector_node]: [BIRD] world x=-4.405 y=1.756 z=4.395 | dist=2.88m bearing=+49.1deg | id=6
+[bird_detector_node-13] [INFO] [1796060998.167861275] [bird_detector_node]: [BIRD] world x=-5.136 y=1.969 z=4.425 | dist=3.05m bearing=+46.1deg | id=6
+[bird_detector_node-13] [INFO] [1796060998.796027182] [bird_detector_node]: [BIRD] world x=-5.888 y=2.145 z=4.515 | dist=3.17m bearing=+37.4deg | id=6
+[bird_detector_node-13] [INFO] [1796060999.448023469] [bird_detector_node]: [BIRD] world x=-6.471 y=2.563 z=4.492 | dist=2.87m bearing=+21.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061000.082789273] [bird_detector_node]: [BIRD] world x=-6.210 y=3.240 z=4.447 | dist=1.67m bearing=-5.6deg | id=6
+[bird_detector_node-13] [INFO] [1796061000.715973312] [bird_detector_node]: [BIRD] world x=-5.233 y=3.457 z=4.367 | dist=0.38m bearing=-84.7deg | id=6
+[bird_detector_node-13] [INFO] [1796061001.369780462] [bird_detector_node]: [BIRD] world x=-4.403 y=3.494 z=4.341 | dist=1.01m bearing=-172.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061002.016692234] [bird_detector_node]: [BIRD] world x=-3.583 y=3.632 z=4.335 | dist=1.87m bearing=-160.2deg | id=6
+[bird_detector_node-13] [INFO] [1796061002.650690643] [bird_detector_node]: [BIRD] world x=-2.876 y=3.731 z=4.307 | dist=2.58m bearing=-122.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061003.304188755] [bird_detector_node]: [BIRD] world x=-2.114 y=3.915 z=4.133 | dist=3.37m bearing=-90.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061003.952637307] [bird_detector_node]: [BIRD] world x=-1.429 y=3.957 z=4.046 | dist=4.03m bearing=-73.6deg | id=6
+[bird_detector_node-13] [INFO] [1796061004.613083967] [bird_detector_node]: [BIRD] world x=-0.643 y=4.161 z=4.105 | dist=4.70m bearing=-49.9deg | id=6
+[bird_detector_node-13] [INFO] [1796061005.246164665] [bird_detector_node]: [BIRD] world x=-0.213 y=4.503 z=4.159 | dist=4.76m bearing=-24.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061005.911623166] [bird_detector_node]: [BIRD] world x=0.074 y=4.973 z=4.084 | dist=4.28m bearing=-3.8deg | id=6
+[bird_detector_node-13] [INFO] [1796061006.542380230] [bird_detector_node]: [BIRD] world x=-0.283 y=5.463 z=3.981 | dist=2.91m bearing=+18.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061007.179907073] [bird_detector_node]: [BIRD] world x=-1.256 y=5.244 z=4.019 | dist=1.07m bearing=+53.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061007.823601053] [bird_detector_node]: [BIRD] world x=-2.131 y=5.078 z=4.023 | dist=1.20m bearing=+141.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061008.464037071] [bird_detector_node]: [BIRD] world x=-2.716 y=5.044 z=4.051 | dist=1.98m bearing=+155.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061009.098869199] [bird_detector_node]: [BIRD] world x=-3.586 y=4.897 z=4.045 | dist=2.82m bearing=+148.6deg | id=6
+[bird_detector_node-13] [INFO] [1796061009.738102826] [bird_detector_node]: [BIRD] world x=-4.291 y=4.920 z=3.833 | dist=3.53m bearing=+117.8deg | id=6
+[bird_detector_node-13] [INFO] [1796061010.411471861] [bird_detector_node]: [BIRD] world x=-4.899 y=4.793 z=3.890 | dist=4.11m bearing=+92.7deg | id=6
+[bird_detector_node-13] [INFO] [1796061011.050327741] [bird_detector_node]: [BIRD] world x=-5.679 y=4.885 z=3.886 | dist=4.89m bearing=+65.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061011.703216388] [bird_detector_node]: [BIRD] world x=-6.459 y=4.649 z=3.916 | dist=5.46m bearing=+48.9deg | id=6
+[bird_detector_node-13] [INFO] [1796061012.335237173] [bird_detector_node]: [BIRD] world x=-7.213 y=4.619 z=3.841 | dist=5.71m bearing=+36.7deg | id=6
+[bird_detector_node-13] [INFO] [1796061012.972288559] [bird_detector_node]: [BIRD] world x=-7.919 y=4.179 z=3.890 | dist=5.73m bearing=+25.2deg | id=6
+[bird_detector_node-13] [INFO] [1796061013.612952045] [bird_detector_node]: [BIRD] world x=-7.819 y=3.496 z=3.923 | dist=4.98m bearing=+15.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061014.253286575] [bird_detector_node]: [BIRD] world x=-7.558 y=2.710 z=3.976 | dist=4.15m bearing=+10.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061014.897864432] [bird_detector_node]: [BIRD] world x=-7.212 y=2.104 z=3.948 | dist=3.22m bearing=+8.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061015.531591776] [bird_detector_node]: [BIRD] world x=-7.109 y=1.219 z=3.987 | dist=2.80m bearing=+11.6deg | id=6
+[bird_detector_node-13] [INFO] [1796061016.176646979] [bird_detector_node]: [BIRD] world x=-6.943 y=0.470 z=4.072 | dist=2.47m bearing=+15.2deg | id=6
+[bird_detector_node-13] [INFO] [1796061016.828524717] [bird_detector_node]: [BIRD] world x=-6.568 y=-0.183 z=4.113 | dist=2.30m bearing=+18.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061017.490695658] [bird_detector_node]: [BIRD] world x=-6.370 y=-0.851 z=4.136 | dist=2.27m bearing=+13.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061018.126692458] [bird_detector_node]: [BIRD] world x=-6.076 y=-1.579 z=4.117 | dist=2.29m bearing=+6.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061018.772637301] [bird_detector_node]: [BIRD] world x=-5.741 y=-2.302 z=4.229 | dist=2.28m bearing=-1.7deg | id=6
+[bird_detector_node-13] [INFO] [1796061019.426025300] [bird_detector_node]: [BIRD] world x=-5.541 y=-2.956 z=4.342 | dist=2.16m bearing=-15.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061020.073445872] [bird_detector_node]: [BIRD] world x=-5.310 y=-3.676 z=4.311 | dist=2.16m bearing=-25.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061020.734360230] [bird_detector_node]: [BIRD] world x=-5.022 y=-4.403 z=4.394 | dist=2.20m bearing=-29.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061021.390561708] [bird_detector_node]: [BIRD] world x=-4.751 y=-5.140 z=4.463 | dist=2.25m bearing=-30.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061022.029805026] [bird_detector_node]: [BIRD] world x=-4.497 y=-5.951 z=4.362 | dist=2.37m bearing=-28.2deg | id=6
+[bird_detector_node-13] [INFO] [1796061022.679866274] [bird_detector_node]: [BIRD] world x=-4.254 y=-6.620 z=4.550 | dist=2.30m bearing=-23.2deg | id=6
+[bird_detector_node-13] [INFO] [1796061023.331353943] [bird_detector_node]: [BIRD] world x=-4.013 y=-7.399 z=4.522 | dist=2.29m bearing=-16.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061023.984790645] [bird_detector_node]: [BIRD] world x=-3.641 y=-8.054 z=4.612 | dist=2.12m bearing=-4.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061024.618910310] [bird_detector_node]: [BIRD] world x=-3.168 y=-8.376 z=4.615 | dist=1.72m bearing=+14.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061025.249778917] [bird_detector_node]: [BIRD] world x=-2.577 y=-7.493 z=4.643 | dist=1.07m bearing=+76.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061025.908527763] [bird_detector_node]: [BIRD] world x=-2.330 y=-6.652 z=4.591 | dist=1.56m bearing=+114.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061026.545051265] [bird_detector_node]: [BIRD] world x=-2.297 y=-5.812 z=4.553 | dist=2.18m bearing=+108.8deg | id=6
+[bird_detector_node-13] [INFO] [1796061027.209268090] [bird_detector_node]: [BIRD] world x=-2.217 y=-5.089 z=4.558 | dist=2.83m bearing=+81.6deg | id=6
+[bird_detector_node-13] [INFO] [1796061027.844638482] [bird_detector_node]: [BIRD] world x=-2.105 y=-4.321 z=4.515 | dist=3.51m bearing=+62.2deg | id=6
+[bird_detector_node-13] [INFO] [1796061028.485830950] [bird_detector_node]: [BIRD] world x=-1.998 y=-3.716 z=4.448 | dist=3.87m bearing=+38.6deg | id=6
+[bird_detector_node-13] [INFO] [1796061029.136857547] [bird_detector_node]: [BIRD] world x=-1.865 y=-3.097 z=4.464 | dist=3.94m bearing=+23.9deg | id=6
+[bird_detector_node-13] [INFO] [1796061029.779887460] [bird_detector_node]: [BIRD] world x=-1.759 y=-2.371 z=4.496 | dist=3.71m bearing=+16.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061030.423985096] [bird_detector_node]: [BIRD] world x=-1.514 y=-1.472 z=4.429 | dist=3.50m bearing=+2.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061031.070323255] [bird_detector_node]: [BIRD] world x=-1.432 y=-0.587 z=4.460 | dist=3.17m bearing=-9.7deg | id=6
+[bird_detector_node-13] [INFO] [1796061031.710851203] [bird_detector_node]: [BIRD] world x=-1.129 y=0.175 z=4.679 | dist=2.74m bearing=-21.6deg | id=6
+[bird_detector_node-13] [INFO] [1796061032.354006726] [bird_detector_node]: [BIRD] world x=-1.152 y=0.872 z=4.666 | dist=2.35m bearing=-23.9deg | id=6
+[bird_detector_node-13] [INFO] [1796061032.990071193] [bird_detector_node]: [BIRD] world x=-1.097 y=1.563 z=4.604 | dist=2.17m bearing=-23.8deg | id=6
+[bird_detector_node-13] [INFO] [1796061033.630540318] [bird_detector_node]: [BIRD] world x=-0.986 y=2.386 z=4.630 | dist=2.22m bearing=-20.2deg | id=6
+[bird_detector_node-13] [INFO] [1796061034.275452939] [bird_detector_node]: [BIRD] world x=-0.685 y=3.124 z=4.631 | dist=2.23m bearing=-19.5deg | id=6
+[ft_fusion_node-16] [WARN] [1796061034.666536634] [ft_fusion_node]: [고장 주입] lidar2_PointCloud2 메시지 차단 시작 (t=74.7s)
+[bird_detector_node-13] [INFO] [1796061034.927490740] [bird_detector_node]: [BIRD] world x=-0.519 y=3.770 z=4.628 | dist=2.10m bearing=-12.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061035.571810421] [bird_detector_node]: [BIRD] world x=-0.130 y=4.395 z=4.427 | dist=2.07m bearing=-8.6deg | id=6
+[bird_detector_node-13] [INFO] [1796061036.210540150] [bird_detector_node]: [BIRD] world x=0.456 y=4.752 z=4.275 | dist=1.98m bearing=-12.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061036.866995581] [bird_detector_node]: [BIRD] world x=1.092 y=5.200 z=4.118 | dist=2.04m bearing=-13.8deg | id=6
+[bird_detector_node-13] [INFO] [1796061037.506904998] [bird_detector_node]: [BIRD] world x=1.616 y=5.735 z=3.996 | dist=2.05m bearing=-7.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061038.145410244] [bird_detector_node]: [BIRD] world x=2.215 y=6.310 z=3.693 | dist=2.13m bearing=+1.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061038.791892240] [bird_detector_node]: [BIRD] world x=2.757 y=6.746 z=3.600 | dist=2.01m bearing=+6.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061039.432004576] [bird_detector_node]: [BIRD] world x=3.355 y=7.261 z=3.602 | dist=1.98m bearing=+9.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061040.072708519] [bird_detector_node]: [BIRD] world x=3.987 y=7.563 z=3.643 | dist=1.89m bearing=+1.7deg | id=6
+[bird_detector_node-13] [INFO] [1796061040.738392526] [bird_detector_node]: [BIRD] world x=4.381 y=6.630 z=3.795 | dist=1.29m bearing=-47.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061041.381854070] [bird_detector_node]: [BIRD] world x=4.871 y=6.318 z=3.875 | dist=1.60m bearing=-68.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061042.021209742] [bird_detector_node]: [BIRD] world x=4.517 y=4.903 z=3.954 | dist=2.49m bearing=-90.2deg | id=6
+[bird_detector_node-13] [INFO] [1796061042.657266112] [bird_detector_node]: [BIRD] world x=4.634 y=4.222 z=3.859 | dist=3.17m bearing=-65.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061043.296247079] [bird_detector_node]: [BIRD] world x=4.756 y=3.529 z=4.054 | dist=3.68m bearing=-41.2deg | id=6
+[bird_detector_node-13] [INFO] [1796061043.931105463] [bird_detector_node]: [BIRD] world x=4.803 y=3.355 z=4.145 | dist=3.30m bearing=-24.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061044.577899460] [bird_detector_node]: [BIRD] world x=4.730 y=2.241 z=4.458 | dist=3.55m bearing=-10.7deg | id=6
+[bird_detector_node-13] [INFO] [1796061045.220124785] [bird_detector_node]: [BIRD] world x=5.167 y=1.428 z=4.231 | dist=3.31m bearing=+10.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061045.851227037] [bird_detector_node]: [BIRD] world x=5.275 y=0.436 z=4.315 | dist=3.05m bearing=+18.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061046.490914937] [bird_detector_node]: [BIRD] world x=5.428 y=-0.465 z=4.358 | dist=2.76m bearing=+20.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061047.132346258] [bird_detector_node]: [BIRD] world x=5.100 y=-1.197 z=4.665 | dist=2.37m bearing=+9.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061047.774988112] [bird_detector_node]: [BIRD] world x=5.343 y=-1.847 z=4.384 | dist=2.12m bearing=+12.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061048.410682437] [bird_detector_node]: [BIRD] world x=5.524 y=-2.594 z=4.193 | dist=2.06m bearing=+9.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061049.052281879] [bird_detector_node]: [BIRD] world x=5.679 y=-3.177 z=3.970 | dist=1.91m bearing=+4.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061049.686682055] [bird_detector_node]: [BIRD] world x=5.863 y=-3.974 z=3.763 | dist=1.98m bearing=-1.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061050.329999892] [bird_detector_node]: [BIRD] world x=6.091 y=-4.606 z=3.529 | dist=1.87m bearing=-2.7deg | id=6
+[bird_detector_node-13] [INFO] [1796061050.974456297] [bird_detector_node]: [BIRD] world x=6.270 y=-5.353 z=3.201 | dist=1.89m bearing=-4.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061051.601879362] [bird_detector_node]: [BIRD] world x=6.387 y=-6.074 z=3.048 | dist=1.90m bearing=-2.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061052.237295173] [bird_detector_node]: [BIRD] world x=6.418 y=-6.821 z=2.877 | dist=1.92m bearing=-1.8deg | id=6
+[bird_detector_node-13] [INFO] [1796061052.881081915] [bird_detector_node]: [BIRD] world x=6.289 y=-7.475 z=2.707 | dist=1.81m bearing=-8.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061053.534795564] [bird_detector_node]: [BIRD] world x=5.544 y=-7.278 z=3.028 | dist=1.21m bearing=-48.7deg | id=6
+[bird_detector_node-13] [INFO] [1796061054.189535070] [bird_detector_node]: [BIRD] world x=4.878 y=-6.750 z=3.110 | dist=1.51m bearing=-90.2deg | id=6
+[bird_detector_node-13] [INFO] [1796061054.832798586] [bird_detector_node]: [BIRD] world x=4.538 y=-5.815 z=2.932 | dist=2.17m bearing=-108.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061055.477975452] [bird_detector_node]: [BIRD] world x=4.440 y=-5.218 z=2.808 | dist=2.62m bearing=-94.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061056.124181156] [bird_detector_node]: [BIRD] world x=4.001 y=-4.724 z=3.005 | dist=3.26m bearing=-60.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061056.767497307] [bird_detector_node]: [BIRD] world x=3.412 y=-4.004 z=3.096 | dist=3.98m bearing=-31.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061057.410299257] [bird_detector_node]: [BIRD] world x=3.193 y=-3.526 z=2.952 | dist=3.89m bearing=-11.8deg | id=6
+[bird_detector_node-13] [INFO] [1796061058.044873708] [bird_detector_node]: [BIRD] world x=2.721 y=-2.952 z=3.009 | dist=3.65m bearing=+3.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061058.686317962] [bird_detector_node]: [BIRD] world x=2.172 y=-2.301 z=3.082 | dist=3.20m bearing=+12.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061059.327572176] [bird_detector_node]: [BIRD] world x=1.708 y=-1.643 z=3.098 | dist=2.70m bearing=+17.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061059.962414006] [bird_detector_node]: [BIRD] world x=1.377 y=-1.005 z=2.997 | dist=2.29m bearing=+17.8deg | id=6
+[bird_detector_node-13] [INFO] [1796061060.600357753] [bird_detector_node]: [BIRD] world x=0.794 y=-0.256 z=3.082 | dist=2.33m bearing=+16.9deg | id=6
+[bird_detector_node-13] [INFO] [1796061061.242375188] [bird_detector_node]: [BIRD] world x=0.278 y=0.446 z=3.085 | dist=2.31m bearing=+12.7deg | id=6
+[bird_detector_node-13] [INFO] [1796061061.883171545] [bird_detector_node]: [BIRD] world x=-0.261 y=1.083 z=3.156 | dist=2.25m bearing=+7.8deg | id=6
+[bird_detector_node-13] [INFO] [1796061062.526327332] [bird_detector_node]: [BIRD] world x=-0.772 y=1.684 z=3.327 | dist=2.13m bearing=+2.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061063.166808307] [bird_detector_node]: [BIRD] world x=-1.227 y=2.319 z=3.290 | dist=2.04m bearing=-6.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061063.795962180] [bird_detector_node]: [BIRD] world x=-1.599 y=2.956 z=3.408 | dist=1.96m bearing=-14.8deg | id=6
+[bird_detector_node-13] [INFO] [1796061064.442617931] [bird_detector_node]: [BIRD] world x=-2.091 y=3.590 z=3.459 | dist=2.01m bearing=-15.6deg | id=6
+[bird_detector_node-13] [INFO] [1796061065.084773284] [bird_detector_node]: [BIRD] world x=-2.528 y=4.079 z=3.335 | dist=1.96m bearing=-9.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061065.720116319] [bird_detector_node]: [BIRD] world x=-2.907 y=4.785 z=3.348 | dist=2.08m bearing=-2.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061066.364229052] [bird_detector_node]: [BIRD] world x=-3.409 y=5.346 z=3.505 | dist=2.07m bearing=+8.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061067.002010020] [bird_detector_node]: [BIRD] world x=-3.777 y=5.954 z=3.468 | dist=1.98m bearing=+8.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061067.641005513] [bird_detector_node]: [BIRD] world x=-4.225 y=6.592 z=3.519 | dist=1.99m bearing=+6.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061068.285470057] [bird_detector_node]: [BIRD] world x=-4.596 y=7.179 z=3.465 | dist=1.92m bearing=+2.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061068.926302739] [bird_detector_node]: [BIRD] world x=-5.044 y=7.837 z=3.491 | dist=1.95m bearing=-1.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061069.566572992] [bird_detector_node]: [BIRD] world x=-5.623 y=8.041 z=3.571 | dist=1.71m bearing=+9.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061070.207393368] [bird_detector_node]: [BIRD] world x=-6.054 y=7.407 z=3.529 | dist=1.29m bearing=+46.0deg | id=6
+[bird_detector_node-13] [INFO] [1796061070.853973713] [bird_detector_node]: [BIRD] world x=-5.679 y=6.650 z=3.520 | dist=1.16m bearing=+85.7deg | id=6
+[bird_detector_node-13] [INFO] [1796061071.498986220] [bird_detector_node]: [BIRD] world x=-5.155 y=5.947 z=3.646 | dist=1.66m bearing=+88.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061072.133050541] [bird_detector_node]: [BIRD] world x=-4.678 y=5.343 z=3.571 | dist=2.28m bearing=+69.9deg | id=6
+[bird_detector_node-13] [INFO] [1796061072.779987546] [bird_detector_node]: [BIRD] world x=-4.079 y=4.940 z=3.432 | dist=2.76m bearing=+60.8deg | id=6
+[bird_detector_node-13] [INFO] [1796061073.420381144] [bird_detector_node]: [BIRD] world x=-3.719 y=4.522 z=3.474 | dist=3.08m bearing=+38.5deg | id=6
+[bird_detector_node-13] [INFO] [1796061074.066423349] [bird_detector_node]: [BIRD] world x=-3.323 y=3.891 z=3.503 | dist=3.38m bearing=+12.3deg | id=6
+[bird_detector_node-13] [INFO] [1796061074.708105781] [bird_detector_node]: [BIRD] world x=-2.869 y=3.323 z=3.505 | dist=3.26m bearing=-3.4deg | id=6
+[bird_detector_node-13] [INFO] [1796061075.350535208] [bird_detector_node]: [BIRD] world x=-2.702 y=3.144 z=3.599 | dist=2.40m bearing=-14.1deg | id=6
+[bird_detector_node-13] [INFO] [1796061075.996230289] [bird_detector_node]: [BIRD] world x=-2.033 y=2.224 z=3.402 | dist=2.49m bearing=-19.7deg | id=19
+[bird_detector_node-13] [INFO] [1796061076.632226817] [bird_detector_node]: [BIRD] world x=-1.451 y=1.319 z=3.513 | dist=2.59m bearing=-21.0deg | id=19
+[bird_detector_node-13] [INFO] [1796061077.272349087] [bird_detector_node]: [BIRD] world x=-0.978 y=0.625 z=3.531 | dist=2.48m bearing=-16.9deg | id=19
+[bird_detector_node-13] [INFO] [1796061077.914402687] [bird_detector_node]: [BIRD] world x=-0.578 y=-0.053 z=3.664 | dist=2.35m bearing=-11.1deg | id=19
+[bird_detector_node-13] [INFO] [1796061078.555787075] [bird_detector_node]: [BIRD] world x=-0.173 y=-0.625 z=3.626 | dist=2.14m bearing=-3.2deg | id=19
+[bird_detector_node-13] [INFO] [1796061079.199963652] [bird_detector_node]: [BIRD] world x=0.279 y=-1.204 z=3.754 | dist=2.02m bearing=+6.7deg | id=19
+[bird_detector_node-13] [INFO] [1796061079.843703032] [bird_detector_node]: [BIRD] world x=0.734 y=-1.862 z=3.665 | dist=2.01m bearing=+12.9deg | id=19
+[bird_detector_node-13] [INFO] [1796061080.484709743] [bird_detector_node]: [BIRD] world x=1.269 y=-2.432 z=3.615 | dist=2.02m bearing=+18.5deg | id=19
+[bird_detector_node-13] [INFO] [1796061081.130183199] [bird_detector_node]: [BIRD] world x=1.698 y=-3.055 z=3.744 | dist=2.05m bearing=+16.0deg | id=19
+[python3-20] WARNING ⚠️ not enough matching points
+[bird_detector_node-13] [INFO] [1796061081.772130329] [bird_detector_node]: [BIRD] world x=2.128 y=-3.692 z=3.708 | dist=2.09m bearing=+9.8deg | id=19
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[bird_detector_node-13] [INFO] [1796061082.405709593] [bird_detector_node]: [BIRD] world x=1.646 y=-4.256 z=3.724 | dist=1.59m bearing=-20.1deg | id=19
+[bird_detector_node-13] [INFO] [1796061083.056079848] [bird_detector_node]: [BIRD] world x=0.505 y=-3.907 z=3.801 | dist=1.19m bearing=-89.7deg | id=19
+[bird_detector_node-13] [INFO] [1796061083.709853678] [bird_detector_node]: [BIRD] world x=-0.302 y=-3.428 z=3.779 | dist=1.79m bearing=-120.5deg | id=19
+[bird_detector_node-13] [INFO] [1796061084.348197185] [bird_detector_node]: [BIRD] world x=-1.067 y=-3.111 z=3.809 | dist=2.54m bearing=-104.6deg | id=19
+[bird_detector_node-13] [INFO] [1796061084.992258531] [bird_detector_node]: [BIRD] world x=-1.638 y=-2.820 z=3.713 | dist=3.14m bearing=-76.4deg | id=19
+[bird_detector_node-13] [INFO] [1796061085.630625218] [bird_detector_node]: [BIRD] world x=-1.925 y=-2.461 z=3.781 | dist=3.42m bearing=-61.4deg | id=19
+[bird_detector_node-13] [INFO] [1796061086.268296100] [bird_detector_node]: [BIRD] world x=-1.802 y=-1.724 z=3.837 | dist=3.39m bearing=-56.4deg | id=19
+[bird_detector_node-13] [INFO] [1796061086.919104397] [bird_detector_node]: [BIRD] world x=-1.474 y=-1.000 z=3.820 | dist=3.37m bearing=-48.6deg | id=19
+[bird_detector_node-13] [INFO] [1796061087.562404380] [bird_detector_node]: [BIRD] world x=-1.181 y=-0.600 z=3.818 | dist=3.15m bearing=-41.1deg | id=19
+[bird_detector_node-13] [INFO] [1796061088.222703316] [bird_detector_node]: [BIRD] world x=-1.015 y=0.361 z=3.992 | dist=3.48m bearing=-32.2deg | id=19
+[bird_detector_node-13] [INFO] [1796061088.867279866] [bird_detector_node]: [BIRD] world x=-0.729 y=1.054 z=3.971 | dist=3.44m bearing=-20.4deg | id=19
+[bird_detector_node-13] [INFO] [1796061089.500877072] [bird_detector_node]: [BIRD] world x=-0.514 y=1.724 z=3.915 | dist=3.20m bearing=-9.0deg | id=19
+[bird_detector_node-13] [INFO] [1796061090.145422134] [bird_detector_node]: [BIRD] world x=-0.267 y=2.493 z=3.826 | dist=2.98m bearing=+4.6deg | id=19
+[bird_detector_node-13] [INFO] [1796061090.783153705] [bird_detector_node]: [BIRD] world x=-0.094 y=3.076 z=3.915 | dist=2.60m bearing=+18.4deg | id=19
+[bird_detector_node-13] [INFO] [1796061091.424697963] [bird_detector_node]: [BIRD] world x=0.197 y=4.153 z=3.983 | dist=2.76m bearing=+25.6deg | id=19
+[bird_detector_node-13] [INFO] [1796061092.069668392] [bird_detector_node]: [BIRD] world x=0.386 y=4.864 z=4.085 | dist=2.53m bearing=+30.1deg | id=19
+[bird_detector_node-13] [INFO] [1796061092.720385006] [bird_detector_node]: [BIRD] world x=0.711 y=5.475 z=4.146 | dist=2.32m bearing=+23.1deg | id=19
+[bird_detector_node-13] [INFO] [1796061093.366713089] [bird_detector_node]: [BIRD] world x=0.930 y=6.262 z=4.214 | dist=2.34m bearing=+11.0deg | id=19
+[bird_detector_node-13] [INFO] [1796061094.014369574] [bird_detector_node]: [BIRD] world x=1.205 y=6.930 z=4.236 | dist=2.17m bearing=-0.6deg | id=19
+[bird_detector_node-13] [INFO] [1796061094.654355572] [bird_detector_node]: [BIRD] world x=1.464 y=7.624 z=4.269 | dist=2.01m bearing=-8.5deg | id=19
+[bird_detector_node-13] [INFO] [1796061095.295999816] [bird_detector_node]: [BIRD] world x=2.582 y=7.289 z=4.381 | dist=1.69m bearing=-54.7deg | id=19
+[bird_detector_node-13] [INFO] [1796061095.947773817] [bird_detector_node]: [BIRD] world x=3.626 y=6.941 z=4.465 | dist=2.45m bearing=-77.2deg | id=19
+[bird_detector_node-13] [INFO] [1796061096.605249080] [bird_detector_node]: [BIRD] world x=4.404 y=6.757 z=4.429 | dist=3.16m bearing=-67.5deg | id=19
+[bird_detector_node-13] [INFO] [1796061097.246113093] [bird_detector_node]: [BIRD] world x=5.125 y=6.670 z=4.358 | dist=3.68m bearing=-47.4deg | id=19
+[bird_detector_node-13] [INFO] [1796061097.893089524] [bird_detector_node]: [BIRD] world x=5.756 y=6.651 z=4.528 | dist=3.84m bearing=-24.5deg | id=19
+[bird_detector_node-13] [INFO] [1796061098.542884318] [bird_detector_node]: [BIRD] world x=6.484 y=6.618 z=4.620 | dist=3.77m bearing=-2.2deg | id=19
+[bird_detector_node-13] [INFO] [1796061099.201107160] [bird_detector_node]: [BIRD] world x=7.389 y=6.444 z=4.671 | dist=3.66m bearing=+14.2deg | id=19
+[bird_detector_node-13] [INFO] [1796061099.846396424] [bird_detector_node]: [BIRD] world x=8.130 y=5.843 z=4.631 | dist=3.21m bearing=+14.4deg | id=19
+[bird_detector_node-13] [INFO] [1796061100.487876324] [bird_detector_node]: [BIRD] world x=8.069 y=5.045 z=4.766 | dist=2.09m bearing=-4.5deg | id=19
+[bird_detector_node-13] [INFO] [1796061101.147318581] [bird_detector_node]: [BIRD] world x=6.928 y=4.015 z=4.904 | dist=1.67m bearing=-80.9deg | id=19
+[bird_detector_node-13] [INFO] [1796061101.788276186] [bird_detector_node]: [BIRD] world x=6.445 y=3.313 z=4.768 | dist=2.55m bearing=-110.4deg | id=19
+[bird_detector_node-13] [INFO] [1796061102.431100044] [bird_detector_node]: [BIRD] world x=6.004 y=2.561 z=4.725 | dist=3.49m bearing=-115.1deg | id=19
+[bird_detector_node-13] [INFO] [1796061103.076087805] [bird_detector_node]: [BIRD] world x=6.100 y=2.026 z=4.564 | dist=3.92m bearing=-88.1deg | id=19
+[bird_detector_node-13] [INFO] [1796061103.726167944] [bird_detector_node]: [BIRD] world x=5.910 y=1.431 z=4.644 | dist=4.50m bearing=-58.2deg | id=19
+[bird_detector_node-13] [INFO] [1796061104.380869164] [bird_detector_node]: [BIRD] world x=5.640 y=0.746 z=4.653 | dist=4.93m bearing=-36.8deg | id=19
+[bird_detector_node-13] [INFO] [1796061105.033622792] [bird_detector_node]: [BIRD] world x=5.474 y=0.086 z=4.665 | dist=4.91m bearing=-18.5deg | id=19
+[bird_detector_node-13] [INFO] [1796061105.690139280] [bird_detector_node]: [BIRD] world x=5.100 y=-0.712 z=4.687 | dist=4.75m bearing=-5.9deg | id=19
+[bird_detector_node-13] [INFO] [1796061106.336837396] [bird_detector_node]: [BIRD] world x=4.964 y=-1.368 z=4.540 | dist=4.14m bearing=+7.8deg | id=19
+[bird_detector_node-13] [INFO] [1796061106.986503106] [bird_detector_node]: [BIRD] world x=4.745 y=-1.999 z=4.525 | dist=3.49m bearing=+18.7deg | id=19
+[bird_detector_node-13] [INFO] [1796061107.632607768] [bird_detector_node]: [BIRD] world x=4.305 y=-2.974 z=4.414 | dist=3.23m bearing=+26.6deg | id=19
+[bird_detector_node-13] [INFO] [1796061108.279733715] [bird_detector_node]: [BIRD] world x=3.913 y=-3.930 z=4.363 | dist=3.10m bearing=+30.6deg | id=19
+[bird_detector_node-13] [INFO] [1796061108.924562495] [bird_detector_node]: [BIRD] world x=3.269 y=-4.703 z=4.624 | dist=2.93m bearing=+25.1deg | id=19
+[bird_detector_node-13] [INFO] [1796061109.574408744] [bird_detector_node]: [BIRD] world x=3.024 y=-5.289 z=4.540 | dist=2.56m bearing=+23.7deg | id=19
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[bird_detector_node-13] [INFO] [1796061110.218243841] [bird_detector_node]: [BIRD] world x=2.945 y=-5.988 z=4.683 | dist=2.41m bearing=+22.3deg | id=19
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[bird_detector_node-13] [INFO] [1796061110.861924317] [bird_detector_node]: [BIRD] world x=2.900 y=-6.667 z=4.711 | dist=2.28m bearing=+19.1deg | id=19
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[python3-20] WARNING ⚠️ not enough matching points
+[bird_detector_node-13] [INFO] [1796061111.506381788] [bird_detector_node]: [BIRD] world x=3.816 y=-6.664 z=4.547 | dist=2.04m bearing=+44.3deg | id=19
+[bird_detector_node-13] [INFO] [1796061112.158959757] [bird_detector_node]: [BIRD] world x=4.421 y=-5.302 z=4.616 | dist=1.98m bearing=+93.1deg | id=19
+[map_server-10] [INFO] [1796061112.430483549] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-10] [INFO] [1796061112.430626183] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-10] [INFO] [1796061112.430739398] [map_server]: Deactivating
+[map_server-10] [INFO] [1796061112.430799960] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1796061112.430499627] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-12] [INFO] [1796061112.430625951] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[lifecycle_manager-12] [INFO] [1796061112.430691223] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[robot_state_publisher-4] [INFO] [1796061112.430562554] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-7] [INFO] [1796061112.430609663] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rviz2-3] [INFO] [1796061112.430613575] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-8] [INFO] [1796061112.430609052] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[eval_logger_node-17] [INFO] [1796061112.431511271] [eval_logger_node]: [평가로거] 종료 → /home/seo/ros2_ws/ugv_ws/logs/thesis_smc/thesis_multi_lidar2_s3_20261201_024849.csv
+[eval_logger_node-17] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[amcl-11] [INFO] [1796061112.433951502] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-11] [INFO] [1796061112.434037454] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-11] [INFO] [1796061112.434113202] [amcl]: Deactivating
+[amcl-11] [INFO] [1796061112.434130401] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[map_server-10] [INFO] [1796061112.441159556] [map_server]: Cleaning up
+[map_server-10] [INFO] [1796061112.441284549] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[amcl-11] [INFO] [1796061112.444380888] [amcl]: Cleaning up
+[map_server-10] [INFO] [1796061112.446691709] [map_server]: Destroying
+[amcl-11] [INFO] [1796061112.449315107] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[amcl-11] [INFO] [1796061112.453538622] [amcl]: Destroying
+[lifecycle_manager-12] [INFO] [1796061112.458874301] [lifecycle_manager_localization]: Destroying lifecycle_manager_localization
+[joint_state_publisher-5] Traceback (most recent call last):
+[joint_state_publisher-5]   File "/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher", line 33, in <module>
+[joint_state_publisher-5]     sys.exit(load_entry_point('joint-state-publisher==2.4.0', 'console_scripts', 'joint_state_publisher')())
+[joint_state_publisher-5]   File "/opt/ros/humble/lib/python3.10/site-packages/joint_state_publisher/joint_state_publisher.py", line 466, in main
+[joint_state_publisher-5]     rclpy.spin(jsp)
+[joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[joint_state_publisher-5]     executor.spin_once()
+[joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[joint_state_publisher-5]     self._spin_once_impl(timeout_sec)
+[joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[joint_state_publisher-5]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[joint_state_publisher-5]     return next(self._cb_iter)
+[joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[joint_state_publisher-5]     raise ExternalShutdownException()
+[joint_state_publisher-5] rclpy.executors.ExternalShutdownException
+[pointcloud_to_laserscan_node-9] Traceback (most recent call last):
+[pointcloud_to_laserscan_node-9]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_to_scan_pkg/lib/python3.10/site-packages/pcd_to_scan_pkg/pointcloud_to_laserscan_node.py", line 518, in main
+[pointcloud_to_laserscan_node-9]     rclpy.spin(node)
+[pointcloud_to_laserscan_node-9]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[pointcloud_to_laserscan_node-9]     executor.spin_once()
+[pointcloud_to_laserscan_node-9]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[pointcloud_to_laserscan_node-9]     self._spin_once_impl(timeout_sec)
+[pointcloud_to_laserscan_node-9]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[pointcloud_to_laserscan_node-9]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[pointcloud_to_laserscan_node-9]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[pointcloud_to_laserscan_node-9]     return next(self._cb_iter)
+[pointcloud_to_laserscan_node-9]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[pointcloud_to_laserscan_node-9]     raise ExternalShutdownException()
+[pointcloud_to_laserscan_node-9] rclpy.executors.ExternalShutdownException
+[pointcloud_to_laserscan_node-9] 
+[pointcloud_to_laserscan_node-9] During handling of the above exception, another exception occurred:
+[pointcloud_to_laserscan_node-9] 
+[pointcloud_to_laserscan_node-9] Traceback (most recent call last):
+[pointcloud_to_laserscan_node-9]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_to_scan_pkg/lib/pcd_to_scan_pkg/pointcloud_to_laserscan_node", line 33, in <module>
+[pointcloud_to_laserscan_node-9]     sys.exit(load_entry_point('pcd-to-scan-pkg==0.0.1', 'console_scripts', 'pointcloud_to_laserscan_node')())
+[pointcloud_to_laserscan_node-9]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_to_scan_pkg/lib/python3.10/site-packages/pcd_to_scan_pkg/pointcloud_to_laserscan_node.py", line 525, in main
+[pointcloud_to_laserscan_node-9]     rclpy.shutdown()
+[pointcloud_to_laserscan_node-9]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[pointcloud_to_laserscan_node-9]     _shutdown(context=context)
+[pointcloud_to_laserscan_node-9]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[pointcloud_to_laserscan_node-9]     return context.shutdown()
+[pointcloud_to_laserscan_node-9]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[pointcloud_to_laserscan_node-9]     self.__context.shutdown()
+[pointcloud_to_laserscan_node-9] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[trajectory_viz_node-15] Traceback (most recent call last):
+[trajectory_viz_node-15]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/python3.10/site-packages/pcd_cluster_pkg/trajectory_viz_node.py", line 83, in main
+[trajectory_viz_node-15]     rclpy.spin(node)
+[trajectory_viz_node-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[trajectory_viz_node-15]     executor.spin_once()
+[trajectory_viz_node-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[trajectory_viz_node-15]     self._spin_once_impl(timeout_sec)
+[trajectory_viz_node-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 805, in _spin_once_impl
+[trajectory_viz_node-15]     raise handler.exception()
+[trajectory_viz_node-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/task.py", line 272, in _execute_coroutine_step
+[trajectory_viz_node-15]     result = coro.send(None)
+[trajectory_viz_node-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 488, in handler
+[trajectory_viz_node-15]     await call_coroutine(entity, arg)
+[trajectory_viz_node-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 407, in _execute_subscription
+[trajectory_viz_node-15]     await await_or_execute(sub.callback, msg)
+[trajectory_viz_node-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+[trajectory_viz_node-15]     return callback(*args)
+[trajectory_viz_node-15]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/python3.10/site-packages/pcd_cluster_pkg/trajectory_viz_node.py", line 76, in _odom_cb
+[trajectory_viz_node-15]     self._append(self.robot_path, pos.x, pos.y, msg.header.stamp, self.robot_path_pub)
+[trajectory_viz_node-15]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/python3.10/site-packages/pcd_cluster_pkg/trajectory_viz_node.py", line 65, in _append
+[trajectory_viz_node-15]     publisher.publish(path)
+[trajectory_viz_node-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[trajectory_viz_node-15]     self.__publisher.publish(msg)
+[trajectory_viz_node-15] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[trajectory_viz_node-15] 
+[trajectory_viz_node-15] During handling of the above exception, another exception occurred:
+[trajectory_viz_node-15] 
+[trajectory_viz_node-15] Traceback (most recent call last):
+[trajectory_viz_node-15]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/pcd_cluster_pkg/trajectory_viz_node", line 33, in <module>
+[trajectory_viz_node-15]     sys.exit(load_entry_point('pcd-cluster-pkg==0.0.0', 'console_scripts', 'trajectory_viz_node')())
+[trajectory_viz_node-15]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/python3.10/site-packages/pcd_cluster_pkg/trajectory_viz_node.py", line 88, in main
+[trajectory_viz_node-15]     rclpy.shutdown()
+[trajectory_viz_node-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[trajectory_viz_node-15]     _shutdown(context=context)
+[trajectory_viz_node-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[trajectory_viz_node-15]     return context.shutdown()
+[trajectory_viz_node-15]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[trajectory_viz_node-15]     self.__context.shutdown()
+[trajectory_viz_node-15] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[bird_detector_node-13] Traceback (most recent call last):
+[bird_detector_node-13]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/python3.10/site-packages/pcd_cluster_pkg/bird_detector_node.py", line 762, in main
+[bird_detector_node-13]     rclpy.spin(node)
+[bird_detector_node-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[bird_detector_node-13]     executor.spin_once()
+[bird_detector_node-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[bird_detector_node-13]     self._spin_once_impl(timeout_sec)
+[bird_detector_node-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[bird_detector_node-13]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[bird_detector_node-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[bird_detector_node-13]     return next(self._cb_iter)
+[bird_detector_node-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[bird_detector_node-13]     raise ExternalShutdownException()
+[bird_detector_node-13] rclpy.executors.ExternalShutdownException
+[bird_detector_node-13] 
+[bird_detector_node-13] During handling of the above exception, another exception occurred:
+[bird_detector_node-13] 
+[bird_detector_node-13] Traceback (most recent call last):
+[bird_detector_node-13]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/pcd_cluster_pkg/bird_detector_node", line 33, in <module>
+[bird_detector_node-13]     sys.exit(load_entry_point('pcd-cluster-pkg==0.0.0', 'console_scripts', 'bird_detector_node')())
+[bird_detector_node-13]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/python3.10/site-packages/pcd_cluster_pkg/bird_detector_node.py", line 767, in main
+[bird_detector_node-13]     rclpy.shutdown()
+[bird_detector_node-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[bird_detector_node-13]     _shutdown(context=context)
+[bird_detector_node-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[bird_detector_node-13]     return context.shutdown()
+[bird_detector_node-13]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[bird_detector_node-13]     self.__context.shutdown()
+[bird_detector_node-13] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[ft_fusion_node-16] Traceback (most recent call last):
+[ft_fusion_node-16]   File "/home/seo/ros2_ws/ugv_ws/install/thesis_eval_pkg/lib/thesis_eval_pkg/ft_fusion_node", line 33, in <module>
+[ft_fusion_node-16]     sys.exit(load_entry_point('thesis-eval-pkg==0.0.0', 'console_scripts', 'ft_fusion_node')())
+[ft_fusion_node-16]   File "/home/seo/ros2_ws/ugv_ws/install/thesis_eval_pkg/lib/python3.10/site-packages/thesis_eval_pkg/ft_fusion_node.py", line 212, in main
+[ft_fusion_node-16]     rclpy.spin(node)
+[ft_fusion_node-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[ft_fusion_node-16]     executor.spin_once()
+[ft_fusion_node-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[ft_fusion_node-16]     self._spin_once_impl(timeout_sec)
+[ft_fusion_node-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 805, in _spin_once_impl
+[ft_fusion_node-16]     raise handler.exception()
+[ft_fusion_node-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/task.py", line 272, in _execute_coroutine_step
+[ft_fusion_node-16]     result = coro.send(None)
+[ft_fusion_node-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 488, in handler
+[ft_fusion_node-16]     await call_coroutine(entity, arg)
+[ft_fusion_node-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 396, in _execute_timer
+[ft_fusion_node-16]     await await_or_execute(tmr.callback)
+[ft_fusion_node-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 110, in await_or_execute
+[ft_fusion_node-16]     return callback(*args)
+[ft_fusion_node-16]   File "/home/seo/ros2_ws/ugv_ws/install/thesis_eval_pkg/lib/python3.10/site-packages/thesis_eval_pkg/ft_fusion_node.py", line 180, in _tick
+[ft_fusion_node-16]     self.pub.publish(_make_cloud_xyz32(header, merged))
+[ft_fusion_node-16]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+[ft_fusion_node-16]     self.__publisher.publish(msg)
+[ft_fusion_node-16] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:389
+[bird_pursuit_node-14] Traceback (most recent call last):
+[bird_pursuit_node-14]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/python3.10/site-packages/pcd_cluster_pkg/bird_pursuit_node.py", line 346, in main
+[bird_pursuit_node-14]     rclpy.spin(node)
+[bird_pursuit_node-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[bird_pursuit_node-14]     executor.spin_once()
+[bird_pursuit_node-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[bird_pursuit_node-14]     self._spin_once_impl(timeout_sec)
+[bird_pursuit_node-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[bird_pursuit_node-14]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[bird_pursuit_node-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[bird_pursuit_node-14]     return next(self._cb_iter)
+[bird_pursuit_node-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[bird_pursuit_node-14]     raise ExternalShutdownException()
+[bird_pursuit_node-14] rclpy.executors.ExternalShutdownException
+[bird_pursuit_node-14] 
+[bird_pursuit_node-14] During handling of the above exception, another exception occurred:
+[bird_pursuit_node-14] 
+[bird_pursuit_node-14] Traceback (most recent call last):
+[bird_pursuit_node-14]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/pcd_cluster_pkg/bird_pursuit_node", line 33, in <module>
+[bird_pursuit_node-14]     sys.exit(load_entry_point('pcd-cluster-pkg==0.0.0', 'console_scripts', 'bird_pursuit_node')())
+[bird_pursuit_node-14]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/python3.10/site-packages/pcd_cluster_pkg/bird_pursuit_node.py", line 351, in main
+[bird_pursuit_node-14]     rclpy.shutdown()
+[bird_pursuit_node-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[bird_pursuit_node-14]     _shutdown(context=context)
+[bird_pursuit_node-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[bird_pursuit_node-14]     return context.shutdown()
+[bird_pursuit_node-14]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[bird_pursuit_node-14]     self.__context.shutdown()
+[bird_pursuit_node-14] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[patrol_node-18] Traceback (most recent call last):
+[patrol_node-18]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/python3.10/site-packages/pcd_cluster_pkg/patrol_node.py", line 423, in main
+[patrol_node-18]     rclpy.spin(node)
+[patrol_node-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[patrol_node-18]     executor.spin_once()
+[patrol_node-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[patrol_node-18]     self._spin_once_impl(timeout_sec)
+[patrol_node-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[patrol_node-18]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[patrol_node-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[patrol_node-18]     return next(self._cb_iter)
+[patrol_node-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[patrol_node-18]     raise ExternalShutdownException()
+[patrol_node-18] rclpy.executors.ExternalShutdownException
+[patrol_node-18] 
+[patrol_node-18] During handling of the above exception, another exception occurred:
+[patrol_node-18] 
+[patrol_node-18] Traceback (most recent call last):
+[patrol_node-18]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/pcd_cluster_pkg/patrol_node", line 33, in <module>
+[patrol_node-18]     sys.exit(load_entry_point('pcd-cluster-pkg==0.0.0', 'console_scripts', 'patrol_node')())
+[patrol_node-18]   File "/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/python3.10/site-packages/pcd_cluster_pkg/patrol_node.py", line 428, in main
+[patrol_node-18]     rclpy.shutdown()
+[patrol_node-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+[patrol_node-18]     _shutdown(context=context)
+[patrol_node-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+[patrol_node-18]     return context.shutdown()
+[patrol_node-18]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+[patrol_node-18]     self.__context.shutdown()
+[patrol_node-18] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+[python3-19] Traceback (most recent call last):
+[python3-19]   File "/home/seo/ros2_ws/ugv_ws/install/ugv_gazebo/lib/ugv_gazebo/bird_manager.py", line 345, in <module>
+[python3-19]     main()
+[python3-19]   File "/home/seo/ros2_ws/ugv_ws/install/ugv_gazebo/lib/ugv_gazebo/bird_manager.py", line 329, in main
+[python3-19]     rclpy.spin(node)
+[python3-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 229, in spin
+[python3-19]     executor.spin_once()
+[python3-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 808, in spin_once
+[python3-19]     self._spin_once_impl(timeout_sec)
+[python3-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 797, in _spin_once_impl
+[python3-19]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+[python3-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 780, in wait_for_ready_callbacks
+[python3-19]     return next(self._cb_iter)
+[python3-19]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 681, in _wait_for_ready_callbacks
+[python3-19]     raise ExternalShutdownException()
+[python3-19] rclpy.executors.ExternalShutdownException
+[INFO] [static_transform_publisher-7]: process has finished cleanly [pid 19484]
+[INFO] [static_transform_publisher-8]: process has finished cleanly [pid 19486]
+[INFO] [robot_state_publisher-4]: process has finished cleanly [pid 19478]
+[INFO] [amcl-11]: process has finished cleanly [pid 19492]
+[INFO] [map_server-10]: process has finished cleanly [pid 19490]
+[INFO] [lifecycle_manager-12]: process has finished cleanly [pid 19494]
+[INFO] [rviz2-3]: process has finished cleanly [pid 19476]
+[INFO] [eval_logger_node-17]: process has finished cleanly [pid 19504]
+[ERROR] [pointcloud_to_laserscan_node-9]: process has died [pid 19488, exit code 1, cmd '/home/seo/ros2_ws/ugv_ws/install/pcd_to_scan_pkg/lib/pcd_to_scan_pkg/pointcloud_to_laserscan_node --ros-args -r __node:=pointcloud_to_laserscan_node --params-file /tmp/launch_params_hzo0tdwq'].
+[ERROR] [trajectory_viz_node-15]: process has died [pid 19500, exit code 1, cmd '/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/pcd_cluster_pkg/trajectory_viz_node --ros-args -r __node:=trajectory_viz_node --params-file /tmp/launch_params_sktv30ff'].
+[INFO] [gzclient-2]: process has finished cleanly [pid 19474]
+[ERROR] [python3-20]: process has died [pid 19932, exit code -11, cmd 'python3 /home/seo/ros2_ws/ugv_ws/install/gimbal_camera_pkg/lib/gimbal_camera_pkg/gimbal_bird_tracker.py --ros-args -p model_path:=yolo11l.pt'].
+[ERROR] [bird_pursuit_node-14]: process has died [pid 19498, exit code 1, cmd '/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/pcd_cluster_pkg/bird_pursuit_node --ros-args -r __node:=bird_pursuit_node --params-file /tmp/launch_params_3ozbv8f2'].
+[ERROR] [ft_fusion_node-16]: process has died [pid 19502, exit code 1, cmd '/home/seo/ros2_ws/ugv_ws/install/thesis_eval_pkg/lib/thesis_eval_pkg/ft_fusion_node --ros-args -r __node:=ft_fusion_node --params-file /tmp/launch_params_s404el0_'].
+[ERROR] [joint_state_publisher-5]: process has died [pid 19480, exit code 1, cmd '/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher /home/seo/ros2_ws/ugv_ws/install/ugv_gazebo/share/ugv_gazebo/urdf/ugv_rover.urdf --ros-args -r __node:=joint_state_publisher --params-file /tmp/launch_params_ecziozzv'].
+[ERROR] [patrol_node-18]: process has died [pid 19880, exit code 1, cmd '/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/pcd_cluster_pkg/patrol_node --ros-args -r __node:=patrol_node --params-file /tmp/launch_params_mnd7tv9u'].
+[ERROR] [python3-19]: process has died [pid 19917, exit code 1, cmd 'python3 /home/seo/ros2_ws/ugv_ws/install/ugv_gazebo/lib/ugv_gazebo/bird_manager.py --ros-args -p flight_speed:=1.2 -p bird_max_turn_rate_deg:=120.0 -p bird_sdf_path:=/home/seo/ros2_ws/ugv_ws/install/thesis_eval_pkg/share/thesis_eval_pkg/models/bird_0p5/model.sdf -p random_seed:=3 -p status_rate_hz:=20.0'].
+[ERROR] [bird_detector_node-13]: process has died [pid 19496, exit code 1, cmd '/home/seo/ros2_ws/ugv_ws/install/pcd_cluster_pkg/lib/pcd_cluster_pkg/bird_detector_node --ros-args -r __node:=bird_detector_node --params-file /tmp/launch_params_2n1t15i2'].
+[INFO] [gzserver-1]: process has finished cleanly [pid 19472]
+[gzserver-1] [0m[1;32m[0m[1;32m[0m[1;36m[0m[1;32m[0m
+[gzserver-1] [1;33m[0m[1;31m[0m
