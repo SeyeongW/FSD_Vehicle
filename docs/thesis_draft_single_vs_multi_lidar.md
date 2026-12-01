@@ -36,7 +36,7 @@ LiDAR는 반사점의 거리와 방향으로 3차원 Point Cloud를 생성하여
 단일 LiDAR 기반 조류 탐지·추적 시스템은 Livox Mid-360 센서를 탑재한 이동형 플랫폼을 중심으로 구성하였다. 이동형 플랫폼은 주변 환경의 Point Cloud를 수집하여 조류의 위치를 탐지·추적하며, 벽면에 고정된 짐벌 카메라와 YOLO 기반 객체 인식으로 LiDAR가 탐지한 표적을 시각적으로 재확인한다. 전체 데이터 처리 과정은 Fig. 2와 같다.
 
 > 📷 **[그림 삽입] Fig. 2. Point Cloud Detection and Tracking Pipeline for Single-LiDAR System**
-> 기존 초안 Fig. 2 사용 (또는 [2]의 Fig. 3 "Detection-to-tracking processing pipeline" 인용)
+> 파일: `~/ros2_ws/ugv_ws/logs/thesis_smc/results/fig_single_lidar_pipeline.png` (기존 초안 Fig. 2의 블록 구성을 Fig. 6 스타일로 다시 그림. 추격 제어는 Super-Twisting SMC, 영상 인식은 YOLO11)
 
 먼저 높이 기준 필터로 벽 높이(2.0 m) 이하의 포인트를 제거하여 지면·벽 반사를 배제하고, 로봇 위치 중심의 동적 경계 상자로 플랫폼 자체의 반사점을 제거한다(Self-Point Removal).
 
@@ -263,7 +263,7 @@ LiDAR는 반사점의 거리와 방향으로 3차원 Point Cloud를 생성하여
 | 번호 | 내용 | 출처 | 상태 |
 |---|---|---|---|
 | Fig. 1 | 국내 공항 조류 충돌 현황 | 기존 초안 | 있음 |
-| Fig. 2 | 단일 LiDAR 처리 파이프라인 | 기존 초안 | 있음 |
+| Fig. 2 | 단일 LiDAR 처리 파이프라인 | 기존 초안 Fig. 2 다시 그림 | 완료 (`fig_single_lidar_pipeline.png`) |
 | Fig. 3 | RViz2 바운딩 박스 | [2] Fig. 4 | 있음 |
 | Fig. 4 | YOLO 인식 화면 | [2] Fig. 6 | 있음 (생략 가능) |
 | Fig. 5 | 다중 LiDAR 탐지 영역 | 기존 초안 Fig. 3 | 있음 |
